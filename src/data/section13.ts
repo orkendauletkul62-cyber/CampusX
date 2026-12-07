@@ -1,0 +1,707 @@
+import type { Section, Topic } from '@/types';
+
+// SECTION 13 — The Neuroscience of Performance (12 topics)
+export const section13: Section = {
+  id: 's13',
+  title: 'The Neuroscience of Performance',
+  shortTitle: 'Performance & Neuroscience',
+  description:
+    "How the brain's biology supports optimal performance: from flow states and stress to motivation, sleep, and the unexpected role of glial cells.",
+  direction: 'neurobiology',
+  icon: 'zap',
+  color: '#f39c12',
+  order: 13,
+  topicIds: [],
+};
+
+export const section13Topics: Topic[] = [
+  {
+    id: 's13-t1',
+    sectionId: 's13',
+    title: 'Flow State and Optimal Performance',
+    subtitle: 'Being so absorbed that time seems to disappear',
+    order: 1,
+    estMinutes: 14,
+    difficulty: 'intermediate',
+    objectives: [
+      'Describe the phenomenology and neural correlates of flow state',
+      'Explain the conditions that enable flow and those that block it',
+      'Apply flow principles to skill development and complex tasks',
+    ],
+    explanation: [
+      'Flow, popularized by Mihaly Csikszentmihalyi, is a state of complete absorption in a challenging activity, where clear goals, immediate feedback, and a match between perceived challenge and perceived skill produce seamless, effortless performance. Neuroscience has begun to map flow: studies using fMRI and EEG show that during flow, there is reduced activity in the default mode network (the brain\'s "monkey mind" that ruminates on self and time), accompanied by increased connectivity in executive and sensory networks. This pattern has been called "transient hypofrontality" — reduced activity in the prefrontal cortex that reduces self-consciousness and inner critics.',
+      "The practical importance is that flow is not magical — it is a brain state that can be engineered. Conditions that enable flow include: a clear, single goal; immediate feedback; a task that matches one's skill level (too easy = boredom, too hard = anxiety); deep concentration without interruption; and a sense of control. Interruptions, multi-tasking, anxiety about outcomes, and monitoring performance ('performance anxiety') all break the flow state. The implication for skill development is deliberate practice that progressively increases challenge while building skill, and work environments that protect uninterrupted blocks of time.",
+    ],
+    concepts: [
+      'The balance of challenge and skill',
+      'Clear goals and immediate feedback',
+      'Reduced default mode network activity',
+      'Transient hypofrontality and the quiet ego',
+      'Flow as an engineered brain state, not just luck',
+    ],
+    examples: [
+      'A rock climber on a difficult route, a pianist in a concert, or a coder debugging complex problems all report the classic flow features: time distortion, merged action and awareness, and loss of self-consciousness.',
+      'Studies of professional athletes show that the best performers are more adept at entering flow states under pressure, which is a skill in itself.',
+    ],
+    applications: [
+      'Structure tasks with clear goals and immediate feedback to enable flow',
+      'Protect uninterrupted time blocks — interruptions are the enemy of flow',
+      'Match task difficulty to skill level; flow lies in the zone between boredom and anxiety',
+    ],
+    takeaways: [
+      'Flow is a reproducible brain state, not a random gift',
+      'It requires a precise match of challenge and skill plus deep concentration',
+      'Creating environments that protect focus is the practical lever for flow',
+    ],
+    questions: [
+      'What conditions enable flow and which block it?',
+      'What neural changes accompany the flow state?',
+      'How can someone intentionally cultivate flow in their work?',
+    ],
+    check: [
+      {
+        q: 'The classic "flow channel" lies between…',
+        options: ['Boredom and anxiety', 'Anxiety and panic', 'Excitement and exhaustion', 'Focus and distraction'],
+        answer: 0,
+        explain: 'Flow occurs when challenge and skill are both high and well-balanced — between boredom and anxiety.',
+      },
+    ],
+  },
+  {
+    id: 's13-t2',
+    sectionId: 's13',
+    title: 'The Stress Response and Cortisol',
+    subtitle: 'The body\'s alarm system and its cost when chronic',
+    order: 2,
+    estMinutes: 13,
+    difficulty: 'intro',
+    objectives: [
+      'Describe the hypothalamic-pituitary-adrenal (HPA) axis and the acute stress response',
+      'Explain the role of cortisol and its effects on brain and body',
+      'Distinguish acute (helpful) from chronic (harmful) stress',
+    ],
+    explanation: [
+      'The acute stress response is a survival mechanism. When the brain perceives a threat, the hypothalamus activates the HPA axis, which signals the adrenal glands to release cortisol and adrenaline. This mobilizes energy (glucose), sharpens attention, and enhances reaction speed — the "fight or flight" response that once helped humans survive predators. In the short term, this is adaptive and even performance-enhancing.',
+      'Cortisol is the primary stress hormone. In acute situations, it sharpens focus and memory consolidation; chronically elevated cortisol has the opposite effect: it impairs prefrontal cortex function (executive control, decision-making), promotes inflammation, suppresses immune function, and can shrink hippocampal volume, harming memory. The body is designed to return to baseline after the threat passes, but in modern life, chronic stressors — work pressure, financial worry, information overload — keep the HPA axis activated, and the "alert" state becomes the default.',
+      'The performance lesson is that stress is not inherently good or bad — it is a tool whose value depends on duration, intensity, and recovery. Acute stress before a presentation can enhance delivery; chronic stress without recovery erodes health and cognitive function. The key is the stress-recovery cycle: stress followed by deliberate restoration (sleep, exercise, social connection).',
+    ],
+    concepts: [
+      'The HPA axis and cortisol release',
+      'Acute vs. chronic stress',
+      'Cortisol\'s effects on prefrontal cortex and hippocampus',
+      'The stress-recovery cycle and allostasis',
+      'Allostatic load: the cumulative cost of chronic stress',
+    ],
+    examples: [
+      'A student taking a well-prepared exam can use acute stress to enhance focus; the same student cramming for weeks with no sleep experiences chronic cortisol elevation, impairing memory and increasing illness risk.',
+      'Athletes who train at the edge of their capacity but recover well perform better; those who overtrain without recovery experience burnout and injury.',
+    ],
+    applications: [
+      'Use acute stress strategically before performance moments (public speaking, competitions)',
+      'Build recovery routines (sleep, exercise, decompression) as a non-negotiable part of performance',
+      'Monitor for chronic stress symptoms (persistent fatigue, irritability, illness) and intervene before allostatic load accumulates',
+    ],
+    takeaways: [
+      'Acute stress can enhance performance; chronic stress erodes it',
+      'The HPA axis is designed for short-term threats, not long-term background activation',
+      'Recovery is not optional — it is the necessary counterpart to stress',
+    ],
+    questions: [
+      'What is the HPA axis and what does it do?',
+      'What are the differences between acute and chronic stress on the brain?',
+      'Why is recovery as important as stress for performance?',
+    ],
+    check: [
+      {
+        q: 'Chronically elevated cortisol is harmful because it…',
+        options: [
+          'Enhances memory and immune function',
+          'Impairs prefrontal cortex function and promotes inflammation',
+          'Increases hippocampal volume',
+          'Reduces alertness',
+        ],
+        answer: 1,
+        explain: 'Chronic cortisol impairs the prefrontal cortex, harms memory structures, and increases inflammation throughout the body.',
+      },
+    ],
+  },
+  {
+    id: 's13-t3',
+    sectionId: 's13',
+    title: 'The Yerkes-Dodson Law',
+    subtitle: 'The relationship between arousal and performance',
+    order: 3,
+    estMinutes: 12,
+    difficulty: 'intermediate',
+    objectives: [
+      'Explain the Yerkes-Dodson law and its inverted-U shape',
+      'Distinguish task difficulty and individual differences in optimal arousal',
+      'Apply the law to understand performance under pressure',
+    ],
+    explanation: [
+      'The Yerkes-Dodson law is one of the oldest and most robust principles in performance psychology: performance improves with physiological or mental arousal, but only up to a point. Beyond that optimal point, further arousal leads to performance decline, producing the classic inverted-U curve. Too little arousal produces apathy and lack of motivation; too much produces anxiety and choking.',
+      'The position of the curve depends on two moderators. Task difficulty matters: simple or well-rehearsed tasks have a higher optimal arousal level (more stress can be handled because the task is familiar), while complex, novel tasks have a lower optimal arousal level — they require calm focus to allow the prefrontal cortex room to think. Individual differences also matter: some people are naturally more resilient to stress, and experience in a domain shifts the curve rightward.',
+      'The practical implication is that "more stress" is not always better. A public speaker needs some arousal to be energized, but too much causes stage fright. A chess player needs calm focus. The strategic lesson is to assess the task and regulate arousal — through breathing, preparation, or reframing — to land near the optimal point on the curve.',
+    ],
+    concepts: [
+      'The inverted-U curve of arousal vs. performance',
+      'Task difficulty as a moderator of optimal arousal',
+      'Individual differences and experience effects',
+      'Over-arousal (choking) and under-arousal (apathy)',
+      'Breathing and reframing to regulate arousal',
+    ],
+    examples: [
+      'A sprinter needs high arousal for maximum explosive power; a mathematician solving a novel proof performs best with moderate, calm arousal.',
+      'Test-takers who are extremely anxious often perform worse than they would with moderate nervousness — the Yerkes-Dodson curve in action.',
+    ],
+    applications: [
+      'For complex tasks, reduce arousal with breathing, preparation, and sleep before the event',
+      'For simple, rehearsed tasks, increase arousal with energizing routines, caffeine, or competitive framing',
+      'Assess your personal stress baseline and adjust preparation accordingly',
+    ],
+    takeaways: [
+      'Performance and arousal follow an inverted-U relationship',
+      'Simple tasks tolerate higher arousal; complex tasks require lower arousal',
+      'The optimal point depends on the task and the individual',
+    ],
+    questions: [
+      'What does the Yerkes-Dodson law describe?',
+      'How does task difficulty shift the optimal arousal point?',
+      'What strategies help regulate arousal for optimal performance?',
+    ],
+    check: [
+      {
+        q: 'The Yerkes-Dodson law shows that performance and arousal are related…',
+        options: [
+          'Inversely: more arousal always reduces performance',
+          'Directly: more arousal always improves performance',
+          'As an inverted U: too little or too much arousal both reduce performance',
+          'Not at all — they are unrelated',
+        ],
+        answer: 2,
+        explain: 'Both too little and too much arousal reduce performance; the optimal point is in the middle.',
+      },
+    ],
+  },
+  {
+    id: 's13-t4',
+    sectionId: 's13',
+    title: 'Deliberate Practice and Myelin',
+    subtitle: 'How the brain physically changes with focused repetition',
+    order: 4,
+    estMinutes: 14,
+    difficulty: 'advanced',
+    objectives: [
+      'Describe the concept of deliberate practice and its distinction from mere repetition',
+      'Explain the role of myelination in skill acquisition and speed',
+      'Apply the principles of myelin-building practice to skill development',
+    ],
+    explanation: [
+      'Anders Ericsson\'s concept of deliberate practice is specific: it is not just repeating a task, but stretching just beyond one\'s current ability, receiving immediate feedback, and correcting errors. Mere repetition builds fluency but not necessarily improvement; deliberate practice targets the edge of what you can do and pushes it outward. This is how world-class performers in music, sport, and chess are made.',
+      'Myelination is the biological mechanism. Axons are the fibers that transmit neural signals; they are initially insulated only by a thin sheath. Repeated, focused stimulation causes glial cells (oligodendrocytes in the central nervous system) to wrap the axon in layers of myelin — a fatty substance that insulates the axon and dramatically increases the speed and reliability of signal transmission. Myelin is not evenly distributed; it grows in response to the specific patterns of activity you repeat. This means that the physical structure of your brain changes with practice.',
+      'The practical lesson for skill development is that the quality of practice matters more than the quantity. Short, intense sessions of deliberate practice — say 90 minutes with full focus and feedback — are more effective than hours of mindless repetition. Moreover, myelin builds slowly over months and years, which is why world-class expertise is inseparable from the long-term commitment of sustained deliberate practice.',
+    ],
+    concepts: [
+      'Deliberate practice vs. mindless repetition',
+      'The role of myelin in neural conduction speed',
+      'Glial cells and activity-dependent myelination',
+      'The "10,000-hour rule" as a proxy for long-term deliberate practice',
+      'Feedback loops and error correction in practice',
+    ],
+    examples: [
+      'A violinist who practices scales at the edge of their ability with a teacher\'s correction is engaging in deliberate practice; playing the same scales mindlessly for hours is not.',
+      'London taxi drivers show enlarged hippocampi and increased gray matter density from the intense spatial navigation demands of "The Knowledge" — a real-world example of experience-induced brain change.',
+    ],
+    applications: [
+      'Structure practice sessions with clear goals, immediate feedback, and focus on the edge of ability',
+      'Keep sessions short and intense rather than long and distracted — myelin builds best with focused repetition',
+      'Understand that myelin takes months and years to build — skill acquisition is a long game',
+    ],
+    takeaways: [
+      'Deliberate practice is the engine of skill acquisition; it is not just repetition',
+      'Myelin physically insulates axons, making neural signals faster and more reliable',
+      'Skill development is a long-term process of myelin-building, not a quick fix',
+    ],
+    questions: [
+      'What is the difference between deliberate practice and simple repetition?',
+      'How does myelination change the brain\'s physical structure?',
+      'Why is feedback essential for deliberate practice?',
+    ],
+    check: [
+      {
+        q: 'Myelination increases the speed of neural signal transmission by…',
+        options: [
+          'Increasing the number of neurons',
+          'Insulating axons with a fatty sheath',
+          'Reducing the number of synapses',
+          'Increasing blood flow to the brain',
+        ],
+        answer: 1,
+        explain: 'Myelin wraps around axons like insulation on a wire, speeding the electrical signal.',
+      },
+    ],
+  },
+  {
+    id: 's13-t5',
+    sectionId: 's13',
+    title: 'Cognitive Load and Learning',
+    subtitle: 'When the brain\'s working memory is overwhelmed',
+    order: 5,
+    estMinutes: 13,
+    difficulty: 'intermediate',
+    objectives: [
+      'Explain the distinction between working memory, long-term memory, and cognitive load',
+      'Describe the three types of cognitive load (intrinsic, extraneous, germane)',
+      'Apply load management principles to instructional design and learning environments',
+    ],
+    explanation: [
+      'Working memory is the brain\'s scratchpad: it holds information actively in mind for a few seconds, with a severely limited capacity (often estimated at about four chunks of information). When working memory is overloaded, learning is disrupted — the new information cannot be transferred to long-term storage because the scratchpad is full. Long-term memory is essentially unlimited in capacity but requires successful encoding from working memory.',
+      'Cognitive load theory distinguishes three types. Intrinsic load is the inherent complexity of the material itself (e.g., learning long division has more intrinsic load than learning to count). Extraneous load is the mental work imposed by poor instruction — confusing diagrams, unnecessary information, jargon that adds nothing to understanding. Germane load is the mental work of actual learning: building schemas, connecting new information to what is already known. Effective instruction manages intrinsic load, reduces extraneous load, and maximizes germane load.',
+      'The practical takeaway is that learning design should attend to load. Breaking complex material into smaller chunks (reducing intrinsic load), eliminating distracting or confusing elements (reducing extraneous load), and providing opportunities for active processing and schema-building (maximizing germane load) all improve learning efficiency.',
+    ],
+    concepts: [
+      'Working memory capacity and its limits',
+      'The three types of cognitive load: intrinsic, extraneous, germane',
+      'Schema theory: long-term memory organization',
+      'Chunking: grouping information to expand effective working memory',
+      'Instructional design for load management',
+    ],
+    examples: [
+      'A student trying to follow a lecture with dense slides full of text and complex diagrams is experiencing high extraneous load — the slides are fighting the lecture for working memory space.',
+      'Learning a new language in immersive chunks, with previously learned material recycled, reduces intrinsic load by building on existing schemas.',
+    ],
+    applications: [
+      'When designing training or instruction, reduce extraneous load first: clean up visuals, remove jargon, simplify layouts',
+      'Chunk complex material into manageable units that working memory can handle',
+      'Build in active processing: ask learners to explain, summarize, or apply — this builds germane load and deep encoding',
+    ],
+    takeaways: [
+      'Working memory is limited; overload blocks learning',
+      'Good instruction reduces extraneous load and maximizes germane load',
+      'Chunking and schema-building are the primary tools for managing cognitive load',
+    ],
+    questions: [
+      'What are the three types of cognitive load and which should be maximized?',
+      'How does working memory capacity limit learning?',
+      'What instructional strategies reduce load?',
+    ],
+    check: [
+      {
+        q: 'Extraneous cognitive load refers to…',
+        options: [
+          'The inherent difficulty of the material',
+          'The mental work imposed by poor instruction (confusing visuals, jargon)',
+          'The process of building long-term schemas',
+          'The total amount of information remembered',
+        ],
+        answer: 1,
+        explain: 'Extraneous load is imposed by the way information is presented — poor design that adds nothing to learning.',
+      },
+    ],
+  },
+  {
+    id: 's13-t6',
+    sectionId: 's13',
+    title: 'The Spacing Effect',
+    subtitle: 'Why distributed practice beats cramming',
+    order: 6,
+    estMinutes: 12,
+    difficulty: 'intro',
+    objectives: [
+      'Explain the spacing effect and why it is one of the most robust findings in learning science',
+      'Compare massed practice (cramming) with distributed practice',
+      'Apply spaced repetition principles to personal study routines',
+    ],
+    explanation: [
+      'The spacing effect is the finding that information is better retained when study sessions are spread out over time than when they are massed together in a single session (cramming). The effect is robust across ages, materials, and species. The leading explanation is that each time we retrieve a memory, the neural pathway is reconsolidated — it becomes stronger and more durable. Spaced retrieval forces the brain to work harder to recall, and that effort itself is what strengthens the memory trace.',
+      'The timing matters. The optimal interval between study sessions depends on the desired retention interval: for short-term retention (days), a 1-day interval works well; for long-term retention (months, years), expanding intervals (1 day, then 3 days, then 1 week, then 1 month) are more effective. The crucial point is that the forgetting that occurs between sessions — and the subsequent effort of recall — is what makes the learning stick. Cramming creates a sense of fluency in the moment, but the forgetting curve drops sharply once the test begins.',
+      'The practical lesson for learning and revision is deliberate: space out your study, test yourself at the edge of forgetting, and use expanding intervals. Flashcard apps like Anki automate this principle. The lesson extends beyond study: cramming for a presentation may get you through the meeting, but spaced rehearsal produces more durable, adaptable performance.',
+    ],
+    concepts: [
+      'The spacing effect vs. massed practice (cramming)',
+      'Optimal intervals and expanding rehearsal schedules',
+      'The role of retrieval effort in memory strengthening',
+      'The forgetting curve and why cramming feels effective short-term',
+      'Spaced repetition systems (SRS) like Anki',
+    ],
+    examples: [
+      'A language learner who studies vocab for 30 minutes every day for two weeks retains far more than a student who studies for 10 hours in a single session the night before the test.',
+      'Anki flashcards use algorithms to show cards at the exact moment of predicted forgetting, optimizing the spacing effect for long-term retention.',
+    ],
+    applications: [
+      'Space out study sessions rather than cramming — the effort of recall between sessions strengthens memory',
+      'Use expanding intervals: review after 1 day, then 3 days, then 1 week, then longer',
+      'For presentations or performances, rehearse multiple times over several days rather than one long rehearsal',
+    ],
+    takeaways: [
+      'The spacing effect is one of the most robust findings in learning science',
+      'Retrieving information between sessions — at the point of near-forgetting — strengthens it',
+      'Cramming creates short-term fluency; spaced practice produces long-term retention',
+    ],
+    questions: [
+      'What is the spacing effect and why does it work?',
+      'Why does cramming feel effective but fail for long-term retention?',
+      'How can spaced repetition systems like Anki optimize learning?',
+    ],
+    check: [
+      {
+        q: 'The spacing effect shows that…',
+        options: [
+          'Massed practice (cramming) is more effective for long-term retention',
+          'Distributed practice over time is more effective than cramming',
+          'The time of day matters more than the spacing of sessions',
+          'Only the total study time matters, not the distribution',
+        ],
+        answer: 1,
+        explain: 'Distributed practice over time produces better long-term retention than massed practice (cramming).',
+      },
+    ],
+  },
+  {
+    id: 's13-t7',
+    sectionId: 's13',
+    title: 'The Testing Effect',
+    subtitle: 'The power of retrieval practice over passive review',
+    order: 7,
+    estMinutes: 13,
+    difficulty: 'intermediate',
+    objectives: [
+      'Explain the testing effect (retrieval practice) and why it is more effective than re-reading',
+      'Describe the conditions that maximize the testing effect',
+      'Apply retrieval practice to personal study and training routines',
+    ],
+    explanation: [
+      'The testing effect is the phenomenon where actively retrieving information from memory (through self-testing, flashcards, practice problems) produces far better long-term retention than passive review (re-reading, highlighting, re-watching). The act of retrieval itself strengthens the memory trace and makes it more accessible in the future. This is sometimes called the "retrieval-practice effect."',
+      'The effect is robust: multiple meta-analyses show that students who test themselves learn more than those who spend the same amount of time re-reading material. The testing effect works best when the retrieval is effortful but successful — if the answer is too easy, the benefit is reduced; if it is impossible, the learner becomes discouraged. Immediate feedback after retrieval further enhances the effect by correcting errors and reinforcing the correct path.',
+      'The practical implication is a radical shift in study habits: the most effective use of study time is not re-reading or highlighting but self-quizzing, practice problems, and forcing yourself to recall without looking. The " illusion of competence" from re-reading — feeling familiar with the material — is a major barrier to effective learning.',
+    ],
+    concepts: [
+      'The testing effect / retrieval practice',
+      'Passive review vs. active recall',
+      'The illusion of competence from re-reading',
+      'Immediate feedback and its role in strengthening memory',
+      'The desirausility-desirability gap: what feels effective vs. what is effective',
+    ],
+    examples: [
+      'A student who closes their book and writes everything they remember about a topic, then checks their notes, retains more than a student who re-reads the chapter three times.',
+      'Practice tests before an actual exam improve final scores more than equivalent study time spent re-reading the textbook.',
+    ],
+    applications: [
+      'Use self-quizzing and flashcards instead of re-reading when studying',
+      'Take practice tests or do problem sets before the real test — the effort of retrieval is the point',
+      'When learning a skill, practice retrieving the skill from memory, not just repeating the movement',
+    ],
+    takeaways: [
+      'Active retrieval (testing yourself) is more effective than passive re-reading',
+      'The feeling of fluency from re-reading is an illusion — it does not signal true learning',
+      'Self-quizzing is the single most effective use of study time for retention',
+    ],
+    questions: [
+      'Why is the testing effect more effective than re-reading?',
+      'What is the "illusion of competence"?',
+      'How can retrieval practice be applied to skill learning?',
+    ],
+    check: [
+      {
+        q: 'The testing effect demonstrates that…',
+        options: [
+          'Re-reading is the most effective way to learn',
+          'Active retrieval from memory produces better long-term retention than passive review',
+          'Highlighting is more effective than self-testing',
+          'The more time spent studying, the better the retention',
+        ],
+        answer: 1,
+        explain: 'Active retrieval strengthens the memory trace; passive review does not engage the same mechanisms.',
+      },
+    ],
+  },
+  {
+    id: 's13-t8',
+    sectionId: 's13',
+    title: 'Interleaving and Varied Practice',
+    subtitle: 'Mixing it up produces better learning than blocking',
+    order: 8,
+    estMinutes: 13,
+    difficulty: 'advanced',
+    objectives: [
+      'Explain the interleaving effect and how it differs from blocked practice',
+      'Describe why mixing different skills or topics during practice improves retention and transfer',
+      'Apply interleaving principles to personal practice and instructional design',
+    ],
+    explanation: [
+      'In blocked practice, you work on one skill or topic exclusively for a session — say, hitting 50 forehand shots in tennis, or solving 20 algebra problems of the same type. It feels effective in the moment because performance is high during the session. Interleaved practice, by contrast, mixes different skills or topics within a session — hitting forehand, then backhand, then footwork, then a different type of algebra problem. During the session, performance feels harder and less fluent. But across sessions and over time, interleaving produces markedly better retention and transfer to new situations.',
+      'The explanation is that interleaving forces the brain to constantly re-select the appropriate strategy for each problem — this "desirable difficulty" produces deeper learning and more flexible knowledge. Blocked practice produces short-term fluency that does not transfer; interleaving produces slower immediate gains but better long-term mastery. The key insight: the difficulty you feel during interleaved practice is a signal that your brain is working hard to discriminate between categories and strategies, which is exactly what leads to robust learning.',
+      'The practical lesson applies broadly. In sports, mixing different drills in one session is more effective than drilling one skill for hours. In education, mixing problem types within a problem set is more effective than grouping by type. Even in professional development, rotating between different types of tasks in a day can produce better learning than focusing on one deliverable all day.',
+    ],
+    concepts: [
+      'Blocked practice vs. interleaved practice',
+      'The "desirable difficulty" framework',
+      'Retention and transfer as outcomes of interleaving',
+      'Short-term fluency vs. long-term mastery',
+      'Strategy selection and discrimination as the learning mechanism',
+    ],
+    examples: [
+      'A tennis player who practices forehand, backhand, and volley in the same session learns to adapt more quickly than a player who hits only forehands for two hours.',
+      'Medical students who mix different disease categories in study sessions outperform those who study one disease at a time when tested on unfamiliar cases.',
+    ],
+    applications: [
+      'Mix different skills or topic types within a single practice session rather than blocking one skill at a time',
+      'Expect the session to feel harder — that feeling is a sign the brain is discriminating and learning',
+      'Use interleaving for skills that require flexible application in varied contexts',
+    ],
+    takeaways: [
+      'Interleaving produces better long-term retention and transfer than blocked practice',
+      'The difficulty felt during interleaving is a "desirable difficulty" — it signals learning is happening',
+      'Short-term fluency during blocked practice does not transfer well to new situations',
+    ],
+    questions: [
+      'What is the difference between blocked and interleaved practice?',
+      'Why does interleaving produce better long-term outcomes despite feeling harder?',
+      'In what situations is interleaving most effective?',
+    ],
+    check: [
+      {
+        q: 'Interleaved practice involves…',
+        options: [
+          'Working on one skill exclusively for a session',
+          'Mixing different skills or topics within a single session',
+          'Repeating the same task until mastery',
+          'Reading about a skill without practicing it',
+        ],
+        answer: 1,
+        explain: 'Interleaving mixes different skills or topics within a session, producing better long-term learning.',
+      },
+    ],
+  },
+  {
+    id: 's13-t9',
+    sectionId: 's13',
+    title: 'Sleep and Athletic Recovery',
+    subtitle: 'The nightly performance-enhancing intervention',
+    order: 9,
+    estMinutes: 14,
+    difficulty: 'intermediate',
+    objectives: [
+      'Explain the stages of sleep and their respective roles in physical and cognitive recovery',
+      'Describe how sleep supports memory consolidation, muscle repair, and hormone regulation',
+      'Apply sleep hygiene principles to optimize athletic and cognitive performance',
+    ],
+    explanation: [
+      'Sleep is not a passive state; it is an active, architectured process essential for performance. A typical night cycles through four stages: N1 (light sleep onset), N2 (spindles and K-complexes, memory consolidation begins), N3 (deep slow-wave sleep, critical for physical repair, growth hormone release, and immune function), and REM (rapid eye movement, where emotional memory processing, synaptic pruning, and creativity occur). Each stage serves distinct functions, and the architecture changes across the night — early nights have more deep sleep, later nights have more REM.',
+      'The performance relevance is total. Deep sleep is when the body repairs tissues, releases growth hormone, and strengthens the immune system — essential for athletes and anyone under physical stress. REM sleep is when the brain processes emotional memories, consolidates skills practiced during the day, and fosters creative connections. Sleep deprivation — even modest, cumulative loss of one or two hours per night — impairs reaction time, decision-making, accuracy, and injury recovery. The single most underrated performance enhancer is often simply getting 7-9 hours of quality sleep, consistently.',
+      'Sleep hygiene principles include: consistent wake and sleep times (even weekends), darkness and cool temperatures in the bedroom, avoiding screens and blue light before bed (which suppress melatonin), and a wind-down routine that separates sleep from work or stress. The strategic lesson: treat sleep as a performance tool, not a luxury or a time-waste.',
+    ],
+    concepts: [
+      'The four sleep stages: N1, N2, N3 (deep), and REM',
+      'Deep sleep and physical repair / growth hormone',
+      'REM sleep and emotional memory / creativity',
+      'The performance cost of sleep deprivation',
+      'Sleep hygiene and environmental optimization',
+    ],
+    examples: [
+      'A study of basketball players showed that extending sleep to 10 hours improved sprint speed, shooting accuracy, and overall performance — a direct causal link between sleep and athletic output.',
+      'Pulling an all-night study session may produce a sense of having "studied," but the next day\'s recall and problem-solving are significantly impaired by sleep deprivation.',
+    ],
+    applications: [
+      'Prioritize 7-9 hours of sleep as a non-negotiable part of any performance regimen',
+      'Optimize the sleep environment: cool, dark, quiet, screen-free before bed',
+      'Avoid sleep debt accumulation — consistent short sleep is worse than one bad night followed by recovery',
+    ],
+    takeaways: [
+      'Sleep is an active, architectured process with distinct stages serving different functions',
+      'Deep sleep supports physical recovery; REM supports cognitive and emotional processing',
+      'Sleep deprivation impairs reaction time, decision-making, and injury recovery',
+    ],
+    questions: [
+      'What are the four sleep stages and what is each\'s primary function?',
+      'How does sleep deprivation affect athletic and cognitive performance?',
+      'What are the key sleep hygiene principles?',
+    ],
+    check: [
+      {
+        q: 'Deep sleep (N3 stage) is most critical for…',
+        options: [
+          'Emotional memory processing',
+          'Physical tissue repair and growth hormone release',
+          'Dreaming and creativity',
+          'Light sleep onset',
+        ],
+        answer: 1,
+        explain: 'Deep slow-wave sleep is when the body repairs tissues and releases growth hormone.',
+      },
+    ],
+  },
+  {
+    id: 's13-t10',
+    sectionId: 's13',
+    title: 'Motivation and the Dopamine System',
+    subtitle: 'Why wanting and liking are not the same thing',
+    order: 10,
+    estMinutes: 13,
+    difficulty: 'intermediate',
+    objectives: [
+      'Explain the role of dopamine in motivation, anticipation, and reward prediction',
+      'Distinguish dopamine\'s "wanting" from opioid-mediated "liking"',
+      'Apply this framework to understand addiction, goal-setting, and habit formation',
+    ],
+    explanation: [
+      'Dopamine is the most misunderstood molecule in popular neuroscience. The common view is that dopamine = pleasure. The neuroscientific reality is more subtle and more useful: dopamine mediates "wanting" — the motivation to seek rewards, the anticipation of reward, and the activation of pursuit behavior. "Liking" — the actual sensory pleasure of the reward — is mediated by opioid, endocannabinoid, and other hedonic circuits in the brain. You can want something intensely without liking it much, and you can like something without wanting to pursue it.',
+      'This distinction explains a great deal about motivation, goal pursuit, and addiction. Addictive drugs and behaviors hijack the "wanting" system, producing compulsive seeking even when the "liking" (pleasure) has diminished — a state called "hedonic tolerance." Goal-setting and habit formation also operate through the wanting system: the brain learns to associate cues with reward, and dopamine fires in anticipation, which then drives the behavior to obtain the reward. Understanding this helps design better goals (make the anticipated reward vivid and immediate) and break bad habits (disrupt the cue-reward association).',
+    ],
+    concepts: [
+      'Dopamine as the mediator of "wanting," not "liking"',
+      'The opioid/endocannabinoid system and hedonic "liking"',
+      'Reward prediction error and the dopamine teaching signal',
+      'Hedonic tolerance and addiction',
+      'Cue-triggered wanting and habit loops',
+    ],
+    examples: [
+      'A person may compulsively check social media (high "wanting") while finding the actual content (the "liking") only mildly enjoyable after a few minutes — the wanting system outruns the liking system.',
+      'Foods engineered with the "bliss point" (optimal sugar/fat/salt ratios) hijack the wanting system, producing overconsumption even when the liking (taste pleasure) plateaus.',
+    ],
+    applications: [
+      'Make goals vivid, immediate, and socially connected to activate the dopamine wanting system',
+      'Break bad habits by disrupting the cue-routine-reward loop — change the cue or the reward',
+      'Avoid "hedonic adaptation" by varying rewards and not taking pleasurable experiences for granted',
+    ],
+    takeaways: [
+      'Dopamine mediates "wanting" (motivation to seek) not "liking" (pleasure)',
+      'Addiction and overconsumption often reflect a hyperactive wanting system out of sync with liking',
+      'Goal design and habit breaking work by understanding the wanting/liking distinction',
+    ],
+    questions: [
+      'What does dopamine actually mediate — wanting or liking?',
+      'How does the wanting/liking distinction explain addiction?',
+      'How can this framework improve goal-setting and habit formation?',
+    ],
+    check: [
+      {
+        q: 'Dopamine\'s primary role in the brain is to mediate…',
+        options: [
+          'The sensory pleasure of rewards (liking)',
+          'Motivation to seek rewards (wanting)',
+          'The physical sensation of pain',
+          'The consolidation of long-term memories',
+        ],
+        answer: 1,
+        explain: 'Dopamine signals motivation and "wanting" — the brain\'s drive to pursue rewards.',
+      },
+    ],
+  },
+  {
+    id: 's13-t11',
+    sectionId: 's13',
+    title: 'The Role of Glia in Learning',
+    subtitle: 'Beyond neurons: the unsung cells that shape the brain',
+    order: 11,
+    estMinutes: 13,
+    difficulty: 'advanced',
+    objectives: [
+      'Explain the three main types of glial cells and their functions',
+      'Describe how glia support neurons, modulate synaptic strength, and contribute to learning',
+      'Evaluate the historical neglect of glia and the shift toward a more balanced view',
+    ],
+    explanation: [
+      'For most of neuroscience\'s history, glia (Greek for "glue") were treated as the brain\'s structural support cells — the "glue" that holds neurons in place. We now know that glia are far more active and diverse. The three main types are: astrocytes (support metabolic needs, regulate blood flow, and modulate synaptic plasticity), oligodendrocytes (myelinate axons in the central nervous system, enabling fast signal conduction), and microglia (the brain\'s immune sentinels, responding to injury and pruning synapses).',
+      'Glia are not just support; they actively shape learning. Astrocytes release gliotransmitters that modulate synaptic strength — the connections between neurons that are the cellular basis of learning. Oligodendrocytes respond to activity by increasing myelination, which speeds the neural circuits that the skill uses. Microglia prune weak or unused synaptic connections, refining the neural network. The brain is not a neuron-only machine; the glia-neuron dialogue is essential for plasticity, development, and learning.',
+      'The shift toward recognizing glia\'s role is one of the most significant developments in recent neuroscience. It changes how we think about brain disorders (many involve glia, not just neurons), how we design brain-computer interfaces, and how we understand the biological substrate of expertise and recovery after injury. The brain is a partnership, and glia are the senior partners we are only beginning to understand.',
+    ],
+    concepts: [
+      'Astrocytes: metabolic support, synaptic modulation, blood flow regulation',
+      'Oligodendrocytes: central nervous system myelination',
+      'Microglia: immune defense and synaptic pruning',
+      'Activity-dependent myelination and glial plasticity',
+      'The glia-neuron partnership in learning and plasticity',
+    ],
+    examples: [
+      'Studies show that enhancing astrocyte support can improve synaptic plasticity and learning speed in animal models.',
+      'After brain injury, microglia clear debris and prune damaged synapses, which is essential for functional recovery.',
+    ],
+    applications: [
+      'Understand that brain health depends on both neurons and glia — nutrition, sleep, and exercise benefit the whole system',
+      'Recognize that glial dysfunction is linked to many neurological and psychiatric conditions',
+      'Future therapies for learning and repair may target glial pathways as well as neuronal ones',
+    ],
+    takeaways: [
+      'Glia are active participants in learning, not just structural glue',
+      'Astrocytes, oligodendrocytes, and microglia each play distinct roles in supporting and shaping neural function',
+      'The brain is a neuron-glia partnership; both are essential for plasticity and health',
+    ],
+    questions: [
+      'What are the three main types of glial cells and what does each do?',
+      'How do glia support learning at the synaptic level?',
+      'Why was the role of glia historically underestimated?',
+    ],
+    check: [
+      {
+        q: 'Microglia are the brain\'s…',
+        options: [
+          'Metabolic support cells',
+          'Immune sentinels',
+          'Myelinating cells',
+          'Synapse-formers',
+        ],
+        answer: 1,
+        explain: 'Microglia serve as the brain\'s immune cells, responding to injury and pruning synapses.',
+      },
+    ],
+  },
+  {
+    id: 's13-t12',
+    sectionId: 's13',
+    title: 'Neurofeedback and Brain Training',
+    subtitle: 'Training the brain with real-time neural data',
+    order: 12,
+    estMinutes: 14,
+    difficulty: 'advanced',
+    objectives: [
+      'Explain the basic principle of neurofeedback: real-time display of brain activity to teach self-regulation',
+      'Describe the evidence base for neurofeedback in ADHD, anxiety, and peak performance',
+      'Critically evaluate the promises and limitations of commercial brain training',
+    ],
+    explanation: [
+      'Neurofeedback is a form of biofeedback that provides real-time information about brain activity — typically via EEG — and trains the participant to modify their own brain states. The typical protocol involves placing sensors on the scalp, displaying the brainwave pattern (e.g., reducing excessive beta waves, increasing alpha or theta in certain regions), and asking the participant to change the display through mental effort, often reinforced by a video game or movie that plays when the target state is achieved. The learning principle is operant conditioning: the brain learns which mental states produce the desired feedback, and those states become more accessible.',
+      'The evidence base is mixed and highly domain-specific. For ADHD, several randomized trials show that neurofeedback can produce moderate improvements in attention and reductions in hyperactivity, though effect sizes vary and some critics argue that sham neurofeedback produces similar results, raising placebo concerns. For anxiety, training toward calmer brain states (reducing high-beta, increasing alpha) shows promise. For peak performance (e.g., in esports or athletics), the evidence is thinner and more speculative — many claims are based on small samples and lack proper controls. The commercial "brain training" industry (apps, games) largely does not use rigorous neurofeedback protocols and has been fined for exaggerating claims about transferring to real-world cognitive improvement.',
+      'The honest assessment: neurofeedback is a real and promising tool for certain clinical conditions (especially ADHD), but it is not a magic "smart pill." It requires trained practitioners, equipment, and commitment. The broader lesson from the neurofeedback story is that the brain is plastic and can be trained — but the specific protocols matter enormously, and claims of general cognitive enhancement should be treated with healthy skepticism.',
+    ],
+    concepts: [
+      'Neurofeedback as real-time brain-state training',
+      'Operant conditioning and the brain\'s ability to learn its own states',
+      'EEG-based protocols for ADHD, anxiety, and performance',
+      'The placebo and sham-control problem in neurofeedback studies',
+      'The distinction between clinical neurofeedback and commercial brain training',
+    ],
+    examples: [
+      'A child with ADHD trained to reduce theta/beta ratio shows improved sustained attention in several studies, though gains sometimes fade after training ends.',
+      'Alpha-neurofeedback training for anxiety teaches participants to increase relaxed-alpha states, which they can then access during stressful situations.',
+    ],
+    applications: [
+      'For clinical conditions like ADHD, seek trained practitioners and evidence-based protocols',
+      'For performance enhancement, approach claims skeptically and look for studies with proper controls',
+      'Treat commercial brain training apps as entertainment, not scientifically validated neurofeedback',
+    ],
+    takeaways: [
+      'Neurofeedback is a real tool for training brain states, with strongest evidence for ADHD',
+      'The evidence for peak-performance neurofeedback is thinner and more speculative',
+      'Commercial brain training is not the same as clinical neurofeedback',
+    ],
+    questions: [
+      'What is the basic principle of neurofeedback?',
+      'What does the evidence say about neurofeedback for ADHD?',
+      'How does neurofeedback differ from commercial brain training apps?',
+    ],
+    check: [
+      {
+        q: 'The strongest evidence for neurofeedback effectiveness is in the treatment of…',
+        options: [
+          'Alzheimer\'s disease',
+          'ADHD',
+          'Major depressive disorder',
+          'Schizophrenia',
+        ],
+        answer: 1,
+        explain: 'Neurofeedback has the most robust evidence for treating ADHD symptoms, particularly attention and hyperactivity.',
+      },
+    ],
+  },
+];

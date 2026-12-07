@@ -1,0 +1,48 @@
+{
+  "name": "ERUDIT — The Path to Broad Thinking",
+  "short_name": "ERUDIT",
+  "description": "A premium educational platform for developing broad knowledge, strategic thinking, financial literacy, neurobiology, and geopolitical awareness.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0e1a",
+  "theme_color": "#0b0e1a",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Plan",
+      "short_name": "Today",
+      "description": "Open today's study plan",
+      "url": "./#/plan"
+    },
+    {
+      "name": "Sections",
+      "short_name": "Sections",
+      "description": "Browse all 15 educational sections",
+      "url": "./#/sections"
+    }
+  ]
+}
