@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from 'node:url';
 
 // Support both root and GitHub Pages subpath deployments.
 // Vite uses the base set here; PWA manifest is served relative to it.
-const base = process.env.VITE_BASE || '/';
+const base = process.env.VITE_BASE || '/CampusX/';
 
 export default defineConfig({
   base,
